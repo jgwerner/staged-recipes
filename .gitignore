@@ -1,2 +1,4 @@
 .DS_Store
 build_artefacts
+config.bat
+node_modules
